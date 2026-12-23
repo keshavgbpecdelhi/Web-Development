@@ -1,0 +1,99 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.clock {
+  width: min(80vw, 350px);
+  aspect-ratio: 1;
+  border: 12px solid #222;
+  border-radius: 50%;
+  position: relative;
+  background: white;
+  box-shadow:
+    0 0 0 5px #ddd,
+    inset 0 0 15px rgba(0, 0, 0, 0.15),
+    0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.number {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  line-height: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.number-12 { top: 10%; }
+.number-1 { top: 16%; left: 72%; }
+.number-2 { top: 32%; left: 86%; }
+.number-3 { left: 90%; }
+.number-4 { top: 68%; left: 86%; }
+.number-5 { top: 84%; left: 72%; }
+.number-6 { top: 90%; }
+.number-7 { top: 84%; left: 28%; }
+.number-8 { top: 68%; left: 14%; }
+.number-9 { left: 10%; }
+.number-10 { top: 32%; left: 14%; }
+.number-11 { top: 16%; left: 28%; }
+
+.hand {
+  position: absolute;
+  width: 50%;
+  height: 5px;
+  background: #222;
+  top: 50%;
+  left: 0;
+  transform-origin: 100% 50%;
+  transform: rotate(-90deg);
+  border-radius: 5px;
+}
+
+.hour-hand {
+  width: 30%;
+  height: 7px;
+  left: 20%;
+  z-index: 2;
+}
+
+.min-hand {
+  width: 40%;
+  left: 10%;
+  height: 5px;
+  z-index: 3;
+}
+
+.second-hand {
+  width: 45%;
+  left: 5%;
+  height: 2px;
+  background: red;
+  z-index: 4;
+}
+
+.center-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #222;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
